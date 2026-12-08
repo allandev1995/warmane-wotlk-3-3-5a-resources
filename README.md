@@ -20,6 +20,9 @@
 - [Warmane-specific addon projects | Projetos de addons para Warmane](#warmane-specific-addon-projects--projetos-de-addons-para-warmane)
 - [Talent calculators and databases | Calculadoras de talentos e bancos de dados](#talent-calculators-and-databases--calculadoras-de-talentos-e-bancos-de-dados)
 - [Class guides: PvE and PvP | Guias de classe: PvE e PvP](#class-guides-pve-and-pvp--guias-de-classe-pve-e-pvp)
+- [Community guide library | Biblioteca de guias da comunidade](#community-guide-library--biblioteca-de-guias-da-comunidade)
+- [Addon directory | Diretório de addons](#addon-directory--diretório-de-addons)
+- [Macro library | Biblioteca de macros](#macro-library--biblioteca-de-macros)
 - [Useful macro examples | Exemplos úteis de macros](#useful-macro-examples--exemplos-úteis-de-macros)
 - [Addon installation | Instalação de addons](#addon-installation--instalação-de-addons)
 - [Quick tips | Dicas rápidas](#quick-tips--dicas-rápidas)
@@ -98,6 +101,38 @@
 **EN:** Guides can be old or realm-specific. Check the patch version, publication date, comments and whether the advice applies to your character's role.
 
 **PT-BR:** Alguns guias podem estar desatualizados ou ser específicos de determinado reino. Confira a versão do patch, a data de publicação, os comentários e se as recomendações se aplicam à função do seu personagem.
+
+
+## Community guide library | Biblioteca de guias da comunidade
+
+**EN:** The repository now has dedicated pages for classes, professions, PvP and PvE. Start at the guide index and use the template when submitting a new guide.
+
+**PT-BR:** O repositório agora possui páginas específicas para classes, profissões, PvP e PvE. Comece pelo índice de guias e utilize o modelo ao enviar um novo guia.
+
+- [Guide index | Índice de guias](guides/README.md)
+- [Class guides | Guias de classes](guides/classes/README.md)
+- [Profession guides | Guias de profissões](guides/professions/README.md)
+- [PvP guides | Guias de PvP](guides/pvp/README.md)
+- [PvE guides | Guias de PvE](guides/pve/README.md)
+- [Guide submission template | Modelo para enviar um guia](guides/templates/GUIDE_TEMPLATE.md)
+
+## Addon directory | Diretório de addons
+
+**EN:** See the dedicated addon page for installation checks, compatibility notes and a checklist for community submissions.
+
+**PT-BR:** Consulte a página específica de addons para conferir instalação, compatibilidade e uma lista de verificação para contribuições da comunidade.
+
+- [Addon directory | Diretório de addons](addons/README.md)
+
+## Macro library | Biblioteca de macros
+
+**EN:** Browse the macro page for basic examples, testing advice and a template for submitting class-specific macros.
+
+**PT-BR:** Consulte a página de macros para exemplos básicos, recomendações de teste e um modelo para enviar macros específicas de classe.
+
+- [Macro library | Biblioteca de macros](macros/README.md)
+
+---
 
 ## Useful macro examples | Exemplos úteis de macros
 
